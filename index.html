@@ -190,3 +190,72 @@
         <div id="farmers" class="farmer">
             <div>
                 <h3 style="font-size:24px;margin-bottom:6px">Direct Paddy Procurement (விவசாயிகள் நேரடி நெல் கொள்முதல்)</h3>
+                <p style="font-size:14px;color:#fef3c7;max-width:650px">Theni, Cumbum, Periyakulam &amp; Bodi farmers can connect directly with our procurement team for fair market rates, accurate digital weighbridge measurement, and prompt payment.</p>
+            </div>
+            <a href="https://wa.me." target="_blank" class="btn-w">Contact Paddy Procurement</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="f-box">
+            <div class="sec-head" style="margin-bottom:35px">
+                <span class="tag" style="color:#fbbf24">Visit Us in Theni</span>
+                <h2 style="color:#fff">Our Mill, Retail &amp; Corporate Offices</h2>
+            </div>
+            <div class="grid3">
+                <div class="br-card"><h4>Modern Rice Mill (Factory)</h4><p style="font-size:14px;margin-bottom:8px">W8/290, Periyakulam Road, Rathinam Nagar, Theni - 625531, Tamil Nadu.</p><strong style="color:#fff;font-size:14px">Phone: +91 99655 73385</strong></div>
+                <div class="br-card"><h4>Direct Retail Outlet</h4><p style="font-size:14px;margin-bottom:8px">No. 367, Periyakulam Road, Opp. TNEB Office, Theni - 625531, Tamil Nadu.</p><strong style="color:#fff;font-size:14px">Phone: +91 80125 72285</strong></div>
+                <div class="br-card"><h4>Registered Corporate Office</h4><p style="font-size:14px;margin-bottom:8px">No. 15, Boothipuram Road, Theni - 625531, Tamil Nadu.</p><strong style="color:#fff;font-size:14px">Email: ramsinghrice@gmail.com</strong></div>
+            </div>
+            <div class="f-bot">© 2026 M. Ramsingh Agro Foods Pvt. Ltd. All Rights Reserved. | Digital Experience Crafted by <span style="color:#fbbf24;font-weight:700">Aeronexa Technology, Theni</span></div>
+        </div>
+    </footer>
+
+    <script>
+        const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbwOGVMcDgNNA1aETzRZZ8ChkP-nodJP153fxnXt6NSBwhu-XJlIyKAGl4WxIalNF4iYvw/exec";
+
+        function saveToSheet(name, type, variety, kg, pack, location) {
+            if (GOOGLE_SHEET_URL === "YOUR_GOOGLE_SCRIPT_URL_HERE") return;
+            fetch(GOOGLE_SHEET_URL, {
+                method: "POST",
+                mode: "no-cors",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    name: name,
+                    type: type,
+                    variety: variety,
+                    kg: kg,
+                    pack: pack,
+                    location: location
+                })
+            });
+        }
+
+        function ord(b, id) {
+            var selected = document.getElementById(id).value;
+            var kgVal = selected.includes("5 kg") ? "5 kg" : selected.includes("10 kg") ? "10 kg" : selected.includes("26 kg") ? "26 kg" : "260+ kg";
+            var packVal = selected.includes("Bulk") ? "10+ Bags" : "1 Bag";
+
+            saveToSheet("Direct Retail Customer", "Retail Order", b, kgVal, packVal, "Theni / Local");
+
+            var m = "Hello M. Ramsingh Rice Mill, I would like to order *" + b + "* (" + kgVal + " - " + packVal + "). Please share today's price and delivery details.";
+            window.open("https://wa.me" + encodeURIComponent(m), "_blank");
+        }
+
+        function sendBulk() {
+            var n = document.getElementById("qName").value || "Wholesale Buyer";
+            var v = document.getElementById("qVar").value;
+            var q = document.getElementById("qQty").value;
+            var l = document.getElementById("qLoc").value || "Tamil Nadu";
+
+            var kgVal = q.includes("25 - 50") ? "650 - 1300 kg" : q.includes("100+") ? "2600+ kg" : q.includes("5 - 20 Tons") ? "5000 - 20000 kg" : "20+ Tons (Container)";
+            var packVal = q;
+
+            saveToSheet(n, "B2B / Wholesale", v, kgVal, packVal, l);
+
+            var m = "Hello M. Ramsingh Agro Foods,\n*New B2B / Bulk Enquiry*\n• *Buyer:* " + n + "\n• *Variety:* " + v + "\n• *Weight:* " + kgVal + "\n• *Pack:* " + packVal + "\n• *Location:* " + l + "\nPlease share your wholesale quotation.";
+            window.open("https://wa.me" + encodeURIComponent(m), "_blank");
+        }
+    </script>
+</body>
+</html>
