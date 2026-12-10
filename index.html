@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Ramsingh Agro Foods Pvt. Ltd. | Modern Rice Mill, Theni</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: #fafaf9; color: #292524; line-height: 1.6; }
+        .top-bar { background: #064e3b; color: #fde68a; text-align: center; padding: 10px; font-size: 13px; font-weight: 600; }
+        nav { position: sticky; top: 0; z-index: 100; background: #fff; border-bottom: 1px solid #e7e5e4; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .nav-box { max-width: 1200px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { width: 44px; height: 44px; border-radius: 10px; background: linear-gradient(135deg, #b45309, #f59e0b); color: #fff; font-size: 22px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+        .logo-t { font-size: 19px; font-weight: 800; color: #022c22; line-height: 1.1; }
+        .logo-s { font-size: 11px; font-weight: 700; color: #b45309; text-transform: uppercase; }
+        .links { display: flex; gap: 22px; }
+        .links a { text-decoration: none; color: #44403c; font-weight: 600; font-size: 14px; }
+        .btn-dark { background: #064e3b; color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14px; }
+        .hero { background: linear-gradient(135deg, #022c22, #064e3b); color: #fff; padding: 60px 20px; }
+        .hero-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+        .pill { display: inline-block; background: rgba(245,158,11,0.2); border: 1px solid rgba(251,191,36,0.4); color: #fcd34d; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 700; margin-bottom: 18px; }
+        .hero h1 { font-size: 42px; font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+        .hero h1 span { color: #fbbf24; }
+        .hero p { font-size: 16px; color: #d6d3d1; margin-bottom: 26px; }
+        .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 35px; }
+        .btn-gold { background: linear-gradient(135deg, #b45309, #f59e0b); color: #fff; padding: 13px 22px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
+        .btn-glass { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: #fff; padding: 13px 22px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 14px; }
+        .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15); }
+        .st-n { font-size: 26px; font-weight: 800; color: #fbbf24; }
+        .st-l { font-size: 11px; color: #d6d3d1; text-transform: uppercase; }
+        .card-glass { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); padding: 26px; border-radius: 16px; }
+        .card-glass h3 { font-size: 22px; color: #fcd34d; margin-bottom: 6px; }
+        .card-glass p { font-size: 13px; color: #e7e5e4; margin-bottom: 16px; }
+        .fg { margin-bottom: 12px; }
+        .fg label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #d6d3d1; margin-bottom: 4px; }
+        .fc { width: 100%; padding: 11px; border-radius: 8px; border: none; font-size: 14px; color: #1c1917; background: #fff; }
+        .frow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .sec { max-width: 1200px; margin: 0 auto; padding: 65px 20px; }
+        .sec-head { text-align: center; max-width: 680px; margin: 0 auto 45px; }
+        .tag { color: #b45309; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; }
+        .sec-head h2 { font-size: 34px; font-weight: 800; color: #022c22; margin: 6px 0 10px; }
+        .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+        .box { background: #fff; border: 1px solid #e7e5e4; border-radius: 14px; padding: 24px; box-shadow: 0 3px 12px rgba(0,0,0,0.03); }
+        .badge-g { display: inline-block; background: #ecfdf5; color: #065f46; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 50px; margin-bottom: 10px; }
+        .box h3 { font-size: 20px; color: #022c22; margin-bottom: 8px; }
+        .box p { font-size: 14px; color: #57534e; margin-bottom: 16px; }
+        .orow { display: flex; gap: 8px; padding-top: 12px; border-top: 1px solid #f5f5f4; }
+        .sel { flex: 1; padding: 9px; border-radius: 8px; border: 1px solid #d6d3d1; font-size: 13px; font-weight: 600; }
+        .btn-wa { background: #059669; color: #fff; border: none; padding: 9px 14px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer; }
+        .warm { background: #f5f5f4; border-top: 1px solid #e7e5e4; border-bottom: 1px solid #e7e5e4; }
+        .grid5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+        .st-box { background: #fff; border: 1px solid #e7e5e4; border-radius: 12px; padding: 20px; text-align: center; }
+        .num { width: 36px; height: 36px; background: #064e3b; color: #fbbf24; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; margin: 0 auto 10px; }
+        .farmer { background: linear-gradient(135deg, #b45309, #d97706); color: #fff; border-radius: 18px; padding: 36px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; margin-top: 45px; }
+        .btn-w { background: #fff; color: #022c22; padding: 13px 22px; border-radius: 10px; text-decoration: none; font-weight: 800; font-size: 14px; }
+        footer { background: #022c22; color: #d6d3d1; padding: 55px 20px 25px; }
+        .f-box { max-width: 1200px; margin: 0 auto; }
+        .br-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 22px; border-radius: 14px; }
+        .br-card h4 { color: #fbbf24; font-size: 17px; margin-bottom: 8px; }
+        .f-bot { text-align: center; padding-top: 22px; margin-top: 35px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 13px; color: #a8a29e; }
+        @media(max-width:850px){ .hero-grid{grid-template-columns:1fr;} .links{display:none;} }
+    </style>
+</head>
+<body>
+    <div class="top-bar">Celebrating 55+ Years of Excellence (Since 1969) • ISO &amp; FSSAI Certified • Direct Factory Supply from Theni</div>
+    <nav>
+        <div class="nav-box">
+            <div class="logo">
+                <div class="logo-icon">R</div>
+                <div>
+                    <div class="logo-t">M. RAMSINGH</div>
+                    <div class="logo-s">Agro Foods Pvt. Ltd. • Theni</div>
+                </div>
+            </div>
+            <div class="links">
+                <a href="#brands">Our Brands</a>
+                <a href="#b2b">Wholesale &amp; Export</a>
+                <a href="#tech">Modern Mill</a>
+                <a href="#farmers">Paddy Procurement</a>
+                <a href="#contact">Branches</a>
+            </div>
+            <a href="#b2b" class="btn-dark">Bulk Order</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-grid">
+            <div>
+                <div class="pill">Direct From Cumbum Valley, Theni</div>
+                <h1>Pure Quality Rice, <span>Trusted Since 1969.</span></h1>
+                <p>From daily family meals to international container exports—M. Ramsingh Modern Rice Mill delivers hygienically processed, color-sorted premium rice across Tamil Nadu &amp; beyond.</p>
+                <div class="btns">
+                    <a href="#brands" class="btn-gold">Order 5kg / 10kg / 26kg Bags</a>
+                    <a href="#b2b" class="btn-glass">Dealer &amp; Export Enquiry</a>
+                </div>
+                <div class="stats">
+                    <div><div class="st-n">55+</div><div class="st-l">Years Heritage</div></div>
+                    <div><div class="st-n">500+ T</div><div class="st-l">Monthly Capacity</div></div>
+                    <div><div class="st-n">8+</div><div class="st-l">Signature Brands</div></div>
+                </div>
+            </div>
+
+            <div class="card-glass">
+                <h3>Quick Wholesale &amp; Export Quote</h3>
+                <p>For Supermarkets, Hotels, Catering &amp; Export Buyers. Get factory-direct pricing on WhatsApp.</p>
+                <div class="fg"><label>Business / Buyer Name</label><input type="text" id="qName" class="fc" placeholder="e.g., Sri Murugan Supermarket, Madurai"></div>
+                <div class="frow">
+                    <div class="fg"><label>Rice Variety</label>
+                        <select id="qVar" class="fc">
+                            <option>Zebra Atchaya Ponni</option><option>Master Vairam Rajabhogam</option><option>Cuckoo Nei Kitchadi</option><option>Mammooth Sona Steam</option><option>Mister Muthu Idli Rice</option><option>Seeraga Samba (Biryani)</option>
+                        </select>
+                    </div>
+                    <div class="fg"><label>Order Quantity</label>
+                        <select id="qQty" class="fc">
+                            <option>25 - 50 Bags (26kg)</option><option>100+ Bags (Wholesale)</option><option>5 - 20 Tons (Lorry Load)</option><option>Export Container (FCL)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="fg"><label>Delivery City / Country</label><input type="text" id="qLoc" class="fc" placeholder="e.g., Theni / Chennai / Dubai"></div>
+                <button onclick="sendBulk()" class="btn-gold" style="width:100%">Request Factory Price on WhatsApp</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="brands" class="sec">
+        <div class="sec-head">
+            <span class="tag">Direct Factory Outlet • Theni</span>
+            <h2>Our Signature Rice Brands</h2>
+            <p style="color:#57534e">Select your preferred brand and pack size (5kg, 10kg, or 26kg) to place a direct order via WhatsApp with zero middleman margin.</p>
+        </div>
+        <div class="grid3">
+            <div class="box">
+                <div><span class="badge-g">Bestseller • Daily Meals</span><h3>Zebra Atchaya Ponni</h3><p>Aged, silky-sortex boiled rice known for soft texture and high digestibility. Ideal for everyday family meals.</p></div>
+                <div class="orow"><select id="p1" class="sel"><option>5 kg Bag</option><option>10 kg Bag</option><option selected>26 kg Bag</option><option>Bulk (10+ Bags)</option></select><button onclick="ord('Zebra Atchaya Ponni','p1')" class="btn-wa">Order Now</button></div>
+            </div>
+            <div class="box">
+                <div><span class="badge-g">Premium Rajabhogam</span><h3>Master Vairam</h3><p>Fine, slender grains with rich aroma and non-sticky finish. Preferred by households and festive caterers.</p></div>
+                <div class="orow"><select id="p2" class="sel"><option>5 kg Bag</option><option>10 kg Bag</option><option selected>26 kg Bag</option><option>Bulk (10+ Bags)</option></select><button onclick="ord('Master Vairam','p2')" class="btn-wa">Order Now</button></div>
+            </div>
+            <div class="box">
+                <div><span class="badge-g">Special Variety</span><h3>Cuckoo Nei Kitchadi</h3><p>Delicate, aromatic short-to-medium grain rice specially processed for ghee rice, kitchadi, and special dishes.</p></div>
+                <div class="orow"><select id="p3" class="sel"><option>5 kg Bag</option><option>10 kg Bag</option><option selected>26 kg Bag</option><option>Bulk (10+ Bags)</option></select><button onclick="ord('Cuckoo Nei Kitchadi','p3')" class="btn-wa">Order Now</button></div>
+            </div>
+            <div class="box">
+                <div><span class="badge-g">Light &amp; Fluffy</span><h3>Mammooth Sona Steam</h3><p>Hygienically steam-processed Sona Masoori rice. Low starch, lightweight, and easy to cook.</p></div>
+                <div class="orow"><select id="p4" class="sel"><option>5 kg Bag</option><option>10 kg Bag</option><option selected>26 kg Bag</option><option>Bulk (10+ Bags)</option></select><button onclick="ord('Mammooth Sona Steam','p4')" class="btn-wa">Order Now</button></div>
+            </div>
+            <div class="box">
+                <div><span class="badge-g">Soft Idli &amp; Dosa</span><h3>Mister Muthu Idli Rice</h3><p>High-fermentation short-grain parboiled rice that yields pillowy-soft idlis and crispy dosas.</p></div>
+                <div class="orow"><select id="p5" class="sel"><option>5 kg Bag</option><option>10 kg Bag</option><option selected>26 kg Bag</option><option>Bulk (10+ Bags)</option></select><button onclick="ord('Mister Muthu Idli Rice','p5')" class="btn-wa">Order Now</button></div>
+            </div>
+            <div class="box">
+                <div><span class="badge-g">Value &amp; Wholesale</span><h3>Jelly Fish &amp; B Rose</h3><p>Consistent quality boiled and raw rice varieties tailored for bulk kitchen operations and wholesale supply.</p></div>
+                <div class="orow"><select id="p6" class="sel"><option>5 kg Bag</option><option>10 kg Bag</option><option selected>26 kg Bag</option><option>Bulk (10+ Bags)</option></select><button onclick="ord('Jelly Fish & B Rose','p6')" class="btn-wa">Order Now</button></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="b2b" class="warm">
+        <section class="sec">
+            <div class="sec-head">
+                <span class="tag">B2B &amp; Global Trade</span>
+                <h2>Built for Wholesale Dealers, Hotels &amp; Exporters</h2>
+                <p style="color:#57534e">With over five decades of milling expertise in Theni's fertile paddy belt, M. Ramsingh Agro Foods guarantees consistent grain length, zero stones, and timely bulk dispatch.</p>
+            </div>
+            <div class="grid3">
+                <div class="box"><h3>01. Supermarkets &amp; Distributors</h3><p>Dedicated distributor margins, custom private-label branding options, and regular weekly supply across Tamil Nadu &amp; Kerala.</p></div>
+                <div class="box"><h3>02. Hotels &amp; Marriage Halls</h3><p>Aged Ponni, Seeraga Samba &amp; Idli Rice with high cooking yield and uniform texture specially graded for bulk catering.</p></div>
+                <div class="box"><h3>03. International Export Ready</h3><p>Export-grade moisture-controlled packaging for UAE, Singapore, Malaysia, UK &amp; USA with complete FSSAI &amp; lab certification.</p></div>
+            </div>
+        </section>
+    </div>
+
+    <section id="tech" class="sec">
+        <div class="sec-head">
+            <span class="tag">Quality Assurance</span>
+            <h2>5-Stage Modern Milling Precision</h2>
+            <p style="color:#57534e">Every grain passes through automated sorting machinery before reaching your kitchen.</p>
+        </div>
+        <div class="grid5">
+            <div class="st-box"><div class="num">1</div><h4>De-Stoning</h4><p style="font-size:13px;color:#57534e">Removes 100% dust, husk, and stones before processing.</p></div>
+            <div class="st-box"><div class="num">2</div><h4>Steam Parboiling</h4><p style="font-size:13px;color:#57534e">Locks in natural nutrients and ensures non-sticky cooking.</p></div>
+            <div class="st-box"><div class="num">3</div><h4>Silky Polishing</h4><p style="font-size:13px;color:#57534e">Uniform grain size separation for superior visual appeal.</p></div>
+            <div class="st-box"><div class="num">4</div><h4>Color Sorting</h4><p style="font-size:13px;color:#57534e">Optical sensors reject discolored or chalky grains.</p></div>
+            <div class="st-box"><div class="num">5</div><h4>Hygienic Packing</h4><p style="font-size:13px;color:#57534e">Touch-free weighing &amp; sealing in 5kg, 10kg &amp; 26kg bags.</p></div>
+        </div>
+
+        <div id="farmers" class="farmer">
+            <div>
+                <h3 style="font-size:24px;margin-bottom:6px">Direct Paddy Procurement (விவசாயிகள் நேரடி நெல் கொள்முதல்)</h3>
